@@ -2,11 +2,6 @@
 
 ---
 
-**Cost:** under ₹5 from free credits (t3.micro at about $0.01/hour; each explanation costs a fraction of a paisa) · **Time:** 30–40 minutes · **Cleanup:** terminate the EC2 instance (Step 6). Keep the IAM role for later chapters.
-
-**The purpose of this chapter, in one sentence:** turn the raw AI call from Chapter 2 into a tool you'd actually reach for at 2 a.m. — point it at any error log, and get back a plain-English root cause and fix instead of a wall of text to decode yourself.
-
-**Why anyone should spend 30–40 minutes on this:** reading logs under pressure is most of what the job actually looks like day to day, more than any single AWS service. This chapter is the first one in the book that produces something genuinely useful on its own — not just a proof that AI works, but a script you'll likely keep using on real incidents after you finish the lab.
 
 **By the end of this chapter you will have:**
 
@@ -14,10 +9,6 @@
 - Hands-on practice piping real files into an AI model from a server
 - Three worked examples on logs DevOps engineers hit constantly (Kubernetes, Nginx, Linux OOM)
 - A second portfolio-ready script in your GitHub repo
-
-> 🎥 **Video walkthrough:** the full lab, step by step.
-> `🎥 [VIDEO ch03 | QR code + short link | 8–10 min | public YouTube]`
-> Everything is written out below, so the video is optional.
 
 ---
 
