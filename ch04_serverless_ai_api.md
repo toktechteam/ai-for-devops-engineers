@@ -1,10 +1,5 @@
 # Chapter 4: Serverless AI API (Lambda + Bedrock + Function URL)
 
-💸 **Cost:** ~$0 (Lambda free tier: 1M requests + 400,000 GB-seconds/month; Bedrock Nova Micro calls cost fractions of a cent each)
-⏱ **Time:** 25–30 minutes
-🧹 **Cleanup:** delete the Lambda function and its execution role at the end of this chapter
-
-**The purpose of this chapter, in one sentence:** turn the AI call you built in Chapter 2 — a script that only works if you log into a specific server — into an HTTPS API that anything on the internet can call, with no server for you to run at all.
 
 **By the end of this chapter, you will have:**
 - A Lambda function that calls Bedrock and returns an AI answer
@@ -12,7 +7,6 @@
 - An IAM-authenticated endpoint, called with a signed request (not a wide-open public URL)
 - A working pattern: HTTP request in → AI answer out, with no server to manage or patch
 
-🎥 [VIDEO ch04 | QR code + short link | ~8 min | unlisted]
 
 ## Why this matters
 
