@@ -1,20 +1,10 @@
 # Chapter 5: Guardrails (Block Secrets Before They Reach the Model, Mask PII Yourself)
 
-💸 **Cost:** well under $0.05 for the whole lab (guardrail checks are billed per 1,000 characters checked; nothing is charged while the guardrail sits unused)
-⏱ **Time:** 25–30 minutes
-🧹 **Cleanup:** delete the guardrail at the end of this chapter
-
-**The purpose of this chapter, in one sentence:** put a real safety check in front of the AI calls you've been making since Chapter 2, so a secret or a customer's personal data never actually reaches the model in the first place.
-
-**Why anyone should spend 25–30 minutes on this:** Chapter 3 proved that AI is a great log reader. This chapter proves it can be a *safe* log reader too — the chapter you'd point to if a security reviewer ever asked "what stops this AI feature from leaking something it shouldn't?" That question comes up in almost every real AI project, so this is one of the more interview-relevant chapters in the book.
-
 **By the end of this chapter, you will have:**
 - A Bedrock Guardrail that **blocks** AWS keys, private keys and database passwords, before anything reaches the model
 - A local masking function in Python that replaces emails, IP addresses and phone numbers with placeholder tags — deterministic, and under your own control
 - Tested the guardrail from the CLI with `apply-guardrail` — no model call, no model cost
 - Upgraded the Chapter 3 log explainer into `safe_explain.py`: every log is checked for secrets first, then scrubbed of PII, before it ever reaches the model
-
-🎥 [VIDEO ch05 | QR code + short link | ~8 min | unlisted]
 
 ## Why this matters
 
