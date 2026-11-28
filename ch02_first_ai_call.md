@@ -2,11 +2,6 @@
 
 ---
 
-**💸 Cost:** less than ₹5, paid from free credits (t3.micro about $0.01/hour + Nova Micro costs fractions of a paisa per call) · **⏱ Time:** 40–50 minutes · **🧹 Cleanup:** terminate the EC2 instance (Step 7). **Keep** the IAM role for Chapter 3.
-
-**The purpose of this chapter, in one sentence:** call a real AI model from a real server, without ever putting a secret key on that server — the single habit that separates "I made an AI demo" from "I built this the way a production team would."
-
-**Why anyone should spend 40–50 minutes on this:** this is the chapter that makes everything after it make sense. Chapters 3 through 7 all reuse the identity and the calling pattern you build here. If you understand *why* a server can call an AI model with no key anywhere on disk, every later chapter is just "the same trick, different wrapper" — Lambda instead of EC2, a guardrail in front, a dashboard behind. Skip this and the rest of the book feels like memorized commands instead of one idea applied five times.
 
 **By the end of this chapter you will have:**
 
@@ -16,9 +11,6 @@
 - ✅ A least-privilege IAM policy you can explain in an interview
 - ✅ Possibly **+$40 credits** (EC2 launch/terminate + Bedrock playground activities)
 
-> 🎥 **Watch me do it:** the whole lab as one video.
-> `🎥 [VIDEO ch02 | QR code + short link | 10–12 min | public YouTube]`
-> Every step is written below. You don't need the video to finish the lab.
 
 ---
 
