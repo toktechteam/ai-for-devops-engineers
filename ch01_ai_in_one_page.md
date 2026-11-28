@@ -2,11 +2,6 @@
 
 ---
 
-**Cost:** ₹0 (one read-only CLI command) · **Time:** 25–30 minutes · **Cleanup:** none — nothing billable is created in this chapter.
-
-**The purpose of this chapter, in one sentence:** answer every question that's actually stopping you from starting — "do I need to code," "is my job at risk," "what does RAG even mean" — before Chapter 2 asks you to call a real model, so nothing in this book ever feels like jargon you were supposed to already know.
-
-**If you've been putting off learning AI because you don't know where to start, this is that starting point.** Not a theory course, not a math course — a plain-English map of the territory, written for someone who already knows how to run a production system and just needs to see where AI actually fits into that world.
 
 **By the end of this chapter you will have:**
 
@@ -14,10 +9,6 @@
 - A working map of every AI term you'll hear this week — tokens, LLM, context window, embeddings, RAG, agents, MCP, and more — in the order they'd actually come up, each explained in plain language
 - A clear line between what this book teaches you hands-on and what it only names, so you're never lost when you hear a term later that this book didn't cover
 - Confirmed, from the CLI, that Amazon Bedrock and the Nova Micro model are reachable in your account
-
-> 🎥 **Video walkthrough:** the full chapter, step by step.
-> `🎥 [VIDEO ch01 | QR code + short link | 12–15 min | public YouTube]`
-> Everything is also written out below, so the video is optional.
 
 ---
 
