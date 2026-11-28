@@ -1,20 +1,11 @@
 # Chapter 6: Watch Your AI (Token Dashboard and a Budget Alarm)
 
-💸 **Cost:** a few cents at most (CloudWatch custom dashboards are free up to 3 per month; alarms are about $0.10/month each while they exist; SNS email delivery is free)
-⏱ **Time:** 25–30 minutes
-🧹 **Cleanup:** delete the alarm, the dashboard and the SNS topic at the end of this chapter
-
-**The purpose of this chapter, in one sentence:** stop relying on a number printed in your terminal, and build the dashboard-plus-alarm pattern that tells you — by email, automatically — if an AI feature's cost starts climbing.
-
-**Why anyone should spend 25–30 minutes on this:** every chapter before this one printed a token count after each call, but that number disappears the moment you close the terminal. In a real team, nobody watches a terminal for that; they watch a dashboard and get paged when a number crosses a line. This is also one of the first things a DevOps/SRE interview checks for: can you monitor a service you didn't build the billing logic for?
-
 **By the end of this chapter, you will have:**
 - Found the CloudWatch metrics that Amazon Bedrock publishes automatically for every model call — no code changes needed
 - Built a CloudWatch dashboard that shows token usage, invocation count, latency and errors for your Nova Micro calls
 - Created a CloudWatch alarm that emails you when daily token usage crosses a budget you set
 - Proven the alarm actually fires, by temporarily lowering the threshold and generating real traffic
 
-🎥 [VIDEO ch06 | QR code + short link | ~7 min | unlisted]
 
 ## Why this matters
 
