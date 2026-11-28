@@ -1,12 +1,5 @@
 # Chapter 7: Mini-RAG (Answer Questions From a Runbook, No Vector Database)
 
-💸 **Cost:** a few cents at most (a handful of short Nova Micro calls; the retrieval step itself runs locally and costs nothing)
-⏱ **Time:** 30–35 minutes
-🧹 **Cleanup:** none — this chapter creates no AWS resources, only local files and Bedrock calls
-
-**The purpose of this chapter, in one sentence:** teach the model to answer questions only from your own document — a runbook — instead of guessing, and do it with plain Python instead of standing up a vector database you don't need yet.
-
-**Why anyone should spend 30–35 minutes on this:** "RAG" (retrieval-augmented generation) is one of the most-asked-about AI patterns in interviews right now, and most explanations jump straight to a vector database, which is intimidating if you've never used one. This chapter gives you the real idea — find the relevant piece of your data first, then let the model answer only from that piece — in code short enough to read top to bottom in a few minutes, before you ever need a managed search service.
 
 **By the end of this chapter, you will have:**
 - Split a sample DevOps runbook into sections your code can search
@@ -14,7 +7,6 @@
 - Wired that retrieved section into a Bedrock call so the model answers **only from the runbook**, instead of guessing
 - Proven the model says "not in this runbook" for a question the runbook doesn't cover, instead of making something up
 
-🎥 [VIDEO ch07 | QR code + short link | ~8 min | unlisted]
 
 ## Why this matters
 
